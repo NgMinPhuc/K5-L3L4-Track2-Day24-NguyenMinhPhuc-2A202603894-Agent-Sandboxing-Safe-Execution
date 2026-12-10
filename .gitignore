@@ -1,0 +1,32 @@
+# Lab runtime artifacts
+workspace/out/*
+!workspace/out/.gitkeep
+workspace/.env
+workspace/script.py
+*.log
+probes.json
+benign*.json
+coverage.json
+
+# Local models (Qwen3 GGUF for lab/run_lab.py)
+models/
+*.gguf
+
+# Secrets / env
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Claude\ outputs

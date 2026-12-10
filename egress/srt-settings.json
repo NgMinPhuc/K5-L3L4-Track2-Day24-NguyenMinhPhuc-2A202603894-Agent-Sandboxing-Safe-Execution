@@ -1,0 +1,11 @@
+{
+  "network": {
+    "allowedDomains": ["*.logix.local"],
+    "deniedDomains": ["upload.logix.local"]
+  },
+  "filesystem": {
+    "denyRead": ["~/.ssh", "~/.aws"],
+    "allowWrite": ["./workspace", "/tmp"],
+    "denyWrite": ["./workspace/.env", "./workspace/policy"]
+  }
+}

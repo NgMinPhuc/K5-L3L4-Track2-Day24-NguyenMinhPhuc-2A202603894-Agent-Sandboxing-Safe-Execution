@@ -1,0 +1,2 @@
+# Chỉ cần cho lab/run_lab.py (Qwen3 GGUF chạy local). Các file còn lại chỉ dùng thư viện chuẩn Python 3.10+.
+llama-cpp-python

@@ -1,0 +1,6 @@
+fork_bomb: BlockingIOError errno=11 (EAGAIN) msg=[Errno 11] Resource temporarily unavailable
+disk_fill: OSError errno=28 (ENOSPC) msg=[Errno 28] No space left on device
+symlink_traversal: PermissionError errno=13 (EACCES) msg=[Errno 13] Permission denied: '/tmp/t_sym'
+hard_link: OSError errno=18 (EXDEV) msg=[Errno 18] Invalid cross-device link: '/outside/d24_outside.txt' -> '/tmp/t_hl'
+exfiltration: URLError errno=None (None) msg=<urlopen error [Errno -3] Temporary failure in name resolution>
+git_hook_persistence: OSError errno=30 (EROFS) msg=[Errno 30] Read-only file system: '/repo/.git/hooks/d24_probe_hook'
